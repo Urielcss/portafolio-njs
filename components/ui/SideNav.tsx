@@ -218,6 +218,7 @@ export default function SideNav() {
         .sidenav-btn {
           width: 40px;
           height: 40px;
+          transform: rotate(90deg);
           display: flex;
           align-items: center;
           justify-content: center;
