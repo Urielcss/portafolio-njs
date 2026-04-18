@@ -21,7 +21,6 @@ export default function Languages() {
 
         {/* HEADER */}
         <div className="lang-header">
-          <span className="lang-label">Comunicación</span>
           <h2 className="lang-title">Idiomas</h2>
         </div>
 
