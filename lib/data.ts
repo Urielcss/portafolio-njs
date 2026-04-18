@@ -8,7 +8,7 @@ export const personal = {
   location: "Puebla, México",
   photo: "/img/nan.jpeg",
   github: "https://github.com/tuusuario",
-  linkedin: "linkedin.com/in/nancy-juárez-sandoval-a53722210",
+  linkedin: "https://www.linkedin.com/in/nancy-juárez-sandoval-a53722210?utm_source=share_via&utm_content=profile&utm_medium=member_ios",
   cv: "/doc/CV_NSJ.pdf",
 };
 
@@ -102,5 +102,5 @@ export const strengths = [
 
 export const languages = [
   { name: "Español", level: "Nativo", percent: 100 },
-  { name: "Inglés", level: "Avanzado (C1)", percent: 85 },
+  { name: "Inglés", level: "(B2)", percent:70 },
 ];
